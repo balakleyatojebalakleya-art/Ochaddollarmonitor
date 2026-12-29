@@ -222,5 +222,12 @@
     "sell": 45.3,
     "source": "Ощадбанк — Для карток",
     "source_url": "https://www.oschadbank.ua/currency-rate"
+  },
+  {
+    "timestamp": "2026-12-29T02:53:56+00:00",
+    "buy": 44.85,
+    "sell": 45.45,
+    "source": "Ощадбанк — Для карток",
+    "source_url": "https://www.oschadbank.ua/currency-rate"
   }
 ]
